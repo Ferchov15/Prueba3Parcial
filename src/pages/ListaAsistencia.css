@@ -1,0 +1,87 @@
+
+.listaAsistencia-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #325b79, #970a8e);
+}
+
+
+.lista-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 50px 16px;
+}
+
+.lista-card {
+  width: 100%;
+  max-width: 720px;
+  background: linear-gradient(180deg, #452746, #3c8b87);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.lista-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.lista-main-icon {
+  font-size: 52px;
+  color: #0d6efd;
+}
+
+.lista-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.lista-list {
+  background: transparent;
+}
+
+.lista-item {
+  --background: #83da8f;
+  margin-bottom: 10px;
+  border-radius: 12px;
+}
+
+.lista-item ion-label {
+  color: #000000; 
+}
+
+.lista-item h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #000000;
+}
+
+.lista-item p {
+  font-size: 0.9rem;
+  color: #000000;
+}
+
+.lista-join {
+  font-size: 0.8rem;
+  color: #2a5e8b;
+}
+
+.lista-loading {
+  text-align: center;
+  padding: 30px;
+}
+
+.lista-empty {
+  display: block;
+  text-align: center;
+  margin: 25px 0;
+}
+
+.lista-button {
+  margin-top: 20px;
+  --background: #7c0f42;
+  color: #f8f6f6;
+}

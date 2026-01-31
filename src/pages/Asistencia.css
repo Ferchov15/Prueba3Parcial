@@ -1,0 +1,77 @@
+
+.asistencia-page {
+  --background: linear-gradient(135deg, #2089a3, #b80f0f);
+  min-height: 100vh;
+}
+
+.asistencia-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+.asistencia-card {
+  width: 100%;
+  max-width: 520px;
+  background: linear-gradient(180deg, #ffffff, #f2f2f2);
+  border-radius: 18px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.25);
+}
+
+.asistencia-main-icon {
+  font-size: 72px;
+  color: #0d6efd;
+  margin-bottom: 12px;
+}
+
+.asistencia-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #000000; 
+  display: block;
+}
+
+.asistencia-username {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #000000;
+  display: block;
+  margin-bottom: 22px;
+}
+
+
+.digit-box {
+  width: 40px;
+  height: 40px;
+  background: #ffffff;     
+  border: 2px solid #0d6efd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #000000;
+}
+
+.digit-input {
+  --background: #ffffff;   
+  --color: #000000;
+  --padding-start: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.btn-lista {
+  margin-top: 12px;
+}
+
+.btn-salir {
+  margin-top: 10px;
+}
+
+ion-text {
+  font-weight: 500;
+}
